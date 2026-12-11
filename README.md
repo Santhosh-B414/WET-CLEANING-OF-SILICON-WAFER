@@ -35,28 +35,11 @@ The original manual lists example mixtures SC-1: NH₄OH:H₂O₂:H₂O = 1:1:5 
 
 6.	Complete the observation table and review questions.
 
-## Parameter	Observation / information
-
-Initial wafer surface condition	
-
-Contaminant types considered	
-
-Solvent cleaning stage and purpose	
-
-DI-water rinse purpose	
-
-SC-1 stage purpose	
-
-SC-2 stage purpose	
-
-Final rinse / drying method studied	
-
-Visible surface change after cleaning	
-
-Safety controls identified	
+## Parameter	Observation / information 
+<img width="1654" height="951" alt="image" src="https://github.com/user-attachments/assets/6485de30-25ab-4c5f-9799-a2fbeec4d955" />
 
 ## Output to be attached
-A process-flow diagram of the studied cleaning sequence, with each stage labelled by its purpose. Add before/after wafer photographs if provided by the instructor.
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/3c880a15-42df-409b-bcbf-34a3cd6785b8" />
 
 ## Result
 The purpose, sequence and safety requirements of wet silicon-wafer cleaning were studied, and the functions of the major cleaning stages were documented.
